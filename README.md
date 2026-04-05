@@ -52,5 +52,6 @@ React-based dashboard with charts, analytics, and user/product management.
 ---
 
 ## 📫 Contact
-- Email: your-email@example.com  
-- LinkedIn: https://linkedin.com/in/your-profile  
+- Email: jatinder12kumar12dev@gmail.com   
+- LinkedIn: https://www.linkedin.com/in/jatinderkumardev/
+- Portfolio: https://personal-portfolio-qk1m.vercel.app/  
