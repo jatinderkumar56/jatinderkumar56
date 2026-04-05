@@ -2,9 +2,9 @@
 
 ## 🚀Software Developer 
 
-I am a passionate Software Developer with experience in building modern, scalable, and responsive applications using React, Next.js, Node.js, and PhP.
+I am a Software Engineering graduate currently pursuing a Master’s degree in Computer Science. I am a passionate Software Developer with experience in building modern, scalable, and responsive web applications, working on both frontend and backend development.
 
-I enjoy creating real-world projects with clean UI, strong backend logic, and modern technologies.
+I focus on creating real-world projects with clean UI, efficient backend logic, and modern technologies.
 
 ---
 
