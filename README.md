@@ -1,16 +1,56 @@
-## Hi there 👋
+# 👋 Hi, I'm Jatinder Kumar  
 
-<!--
-**jatinderkumar56/jatinderkumar56** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀Software Developer 
 
-Here are some ideas to get you started:
+I am a passionate Software Developer with experience in building modern, scalable, and responsive applications using React, Next.js, Node.js, and PhP.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy creating real-world projects with clean UI, strong backend logic, and modern technologies.
+
+---
+
+## 🛠️ Tech Stack
+- Frontend:	        HTML5, CSS3, JavaScript, React.js, Next.js, Tailwind CSS, Redux, TypeScript, shadcn
+- Backend & Auth:	  Node.js, Express.js, PHP, Python, REST APIs, JWT Authentication, Stripe
+- Databases:	      SQL, MySQL, MongoDB, PostgreSQL, Prisma
+- Testing Tools:    Jest, React Testing Library, PHPUnit
+- Cloud & Tools:    Docker, GitHub, CI/CD (GitHub Actions), Git, Postman, VS Code, Jira
+- Code Practices:	  Agile Methodologies (Scrum), Test-Driven Development, Clean Code principles, Sprint planning
+- Soft Skills:     	Strong problem-solving, analytical thinking, teamwork collaboration, effective communication
+
+---
+
+
+## 💼 Projects
+
+---
+
+### 🔹 BlogCode – Blog Application  
+Full-stack Next.js app with authentication, comments, and user dashboard.  
+🌐 Live: https://blog-app-wajf.vercel.app/  
+💻 GitHub: https://github.com/jatinderkumar56/blog_App  
+
+
+---
+
+### 🔹 TRENDYNEST – E-commerce Platform  
+Full-stack MERN application with authentication, cart system, and Stripe payments.  
+🌐 Live: https://online-shop-1-lb06.onrender.com/  
+💻 GitHub: https://github.com/jatinderkumar56/online_shop  
+
+---
+
+### 🔹 Admin Dashboard  
+React-based dashboard with charts, analytics, and user/product management.  
+🌐 Live: https://my-dashboard-vmgg.vercel.app/
+💻 GitHub: https://github.com/jatinderkumar56/my_dashboard  
+
+---
+
+## 📊 GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jatinderkumar56&show_icons=true)
+
+---
+
+## 📫 Contact
+- Email: your-email@example.com  
+- LinkedIn: https://linkedin.com/in/your-profile  
